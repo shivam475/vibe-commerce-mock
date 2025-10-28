@@ -1,0 +1,213 @@
+/* Container and App Typography */
+body {
+  background-color: #f8fafc;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.09);
+}
+
+h2, h3, h4 {
+  color: #30475e;
+}
+
+/* Product Grid */
+.products-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.product-item {
+  background: #fcfcfc;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  min-width: 200px;
+  flex: 1 1 210px;
+  text-align: center;
+  padding: 18px 12px 16px 12px;
+  box-shadow: 0 2px 6px rgba(60,60,85,0.03);
+  transition: box-shadow 0.15s;
+}
+
+.product-item:hover {
+  box-shadow: 0 6px 32px rgba(60,60,85,0.07);
+}
+
+.product-item h4 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.product-item p {
+  color: #6f737b;
+  font-size: 1rem;
+  margin: 7px 0 15px 0;
+}
+
+.product-item button {
+  padding: 7px 14px;
+  background: #44bd32;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.12s;
+}
+
+.product-item button:hover {
+  background: #2b9537;
+}
+
+/* Cart Styles */
+.cart-view {
+  margin: 42px 0 0 0;
+  padding: 14px 10px;
+  border-radius: 10px;
+  background: #f7fafd;
+  box-shadow: 0 2px 10px rgba(120,120,140,0.04);
+  min-height: 110px;
+}
+
+.cart-view table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+}
+
+.cart-view th, .cart-view td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 8px;
+  font-size: 1rem;
+}
+
+.cart-view th {
+  background: #eaf4fb;
+  font-weight: bold;
+}
+
+.cart-view input[type="number"] {
+  width: 60px;
+  border: 1px solid #b0b7be;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 1rem;
+}
+
+.cart-view button {
+  background: #f14668;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-right: 3px;
+}
+
+.cart-view button:hover {
+  background: #ab233c;
+}
+
+.cart-view .checkout-btn,
+.cart-view > button {
+  background: #0077b6;
+  margin-top: 10px;
+  padding: 8px 20px;
+  border-radius: 7px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.cart-view .checkout-btn:hover,
+.cart-view > button:hover {
+  background: #023e8a;
+}
+
+/* Receipt & Modal */
+.receipt {
+  background: #e7ffe7;
+  border: 1px solid #88e488;
+  margin: 20px 0;
+  border-radius: 8px;
+  padding: 15px 24px;
+  box-shadow: 0 1px 12px rgba(47,183,61,0.06);
+}
+
+.modal {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  width: 320px;
+  max-width: 90%;
+  background: #fff;
+  border: 1.5px solid #4b6cb7;
+  padding: 25px 18px 20px 18px;
+  z-index: 99;
+  border-radius: 12px;
+  box-shadow: 0 8px 40px rgba(45,90,165,0.24);
+  transform: translate(-50%, 0);
+}
+
+.modal h3 {
+  margin-top: 0;
+}
+
+.modal input {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 7px 8px;
+  border-radius: 5px;
+  border: 1px solid #b0b7be;
+  font-size: 1rem;
+}
+
+.modal button {
+  margin: 0 9px 0 0;
+  padding: 7px 20px;
+  border-radius: 7px;
+  border: none;
+  background: #2196f3;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.modal button[type="button"] {
+  background: #888;
+}
+
+.modal button[type="button"]:hover {
+  background: #444;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+  .container {
+    padding: 5px;
+    margin: 0;
+    border-radius: 0;
+  }
+  .products-grid {
+    flex-direction: column;
+    gap: 14px;
+  }
+  .modal {
+    left: 50%;
+    top: 12%;
+    width: 95%;
+    transform: translate(-50%, 0);
+  }
+}
